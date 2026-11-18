@@ -23,7 +23,7 @@ const AdminOrders = () => {
   // listen for new orders
   socket.current.on("newOrder", (order) => {
     dispatch(addOrder(order));
-    // ✅ Show toast notification
+    // Show toast notification
       setToast(`🛒 New order received from ${order.customerId?.name || "Unknown"}`);
     // dispatch({
     //   type: "adminOrders/addOrder",

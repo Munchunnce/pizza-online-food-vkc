@@ -11,7 +11,6 @@ const adminController = {
       next(err);
     }
   },
-
   
   async updateStatus(req, res, next) {
     try {
